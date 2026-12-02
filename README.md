@@ -36,7 +36,7 @@ Here is how `pipeline.py` works from start to finish:
 
 1. Install the required Python libraries:
    ```bash
-   pip install requirement.txt
+   pip install -r requirements.txt
    ```
    *(Note: `openai` is only needed if you enable LLM hypothesis generation.)*
 
