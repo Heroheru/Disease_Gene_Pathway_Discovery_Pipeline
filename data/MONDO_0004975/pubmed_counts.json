@@ -1,0 +1,4025 @@
+{
+  "source": "pubmed",
+  "retrieved_at": "2026-12-02T08:28:00.009637+00:00",
+  "disease": {
+    "id": "MONDO_0004975",
+    "name": "Alzheimer disease"
+  },
+  "n_disease_papers": 215832,
+  "records": [
+    {
+      "symbol": "CYP51A1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 182
+    },
+    {
+      "symbol": "CD74",
+      "gene_id": null,
+      "n_cooccurrence": 29,
+      "n_gene_total": 2004
+    },
+    {
+      "symbol": "AKAP11",
+      "gene_id": "ENSG00000023516",
+      "n_cooccurrence": 0,
+      "n_gene_total": 54
+    },
+    {
+      "symbol": "LCP2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 143
+    },
+    {
+      "symbol": "GRN",
+      "gene_id": "ENSG00000030582",
+      "n_cooccurrence": 295,
+      "n_gene_total": 3315
+    },
+    {
+      "symbol": "INPP4A",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 69
+    },
+    {
+      "symbol": "GNA11",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 675
+    },
+    {
+      "symbol": "TNFRSF1A",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 879
+    },
+    {
+      "symbol": "DRD4",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 1512
+    },
+    {
+      "symbol": "CDK13",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 172
+    },
+    {
+      "symbol": "NDUFB4",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 35
+    },
+    {
+      "symbol": "PILRA",
+      "gene_id": "ENSG00000085514",
+      "n_cooccurrence": 34,
+      "n_gene_total": 73
+    },
+    {
+      "symbol": "CETP",
+      "gene_id": null,
+      "n_cooccurrence": 49,
+      "n_gene_total": 3282
+    },
+    {
+      "symbol": "UQCRC1",
+      "gene_id": "ENSG00000010256",
+      "n_cooccurrence": 11,
+      "n_gene_total": 181
+    },
+    {
+      "symbol": "EFNB1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 210
+    },
+    {
+      "symbol": "APOH",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 311
+    },
+    {
+      "symbol": "SIRT1",
+      "gene_id": null,
+      "n_cooccurrence": 565,
+      "n_gene_total": 18263
+    },
+    {
+      "symbol": "EFNA2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 35
+    },
+    {
+      "symbol": "NDUFB7",
+      "gene_id": "ENSG00000099795",
+      "n_cooccurrence": 1,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "SNRPD3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 29
+    },
+    {
+      "symbol": "ARSA",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 943
+    },
+    {
+      "symbol": "PNPLA3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 1637
+    },
+    {
+      "symbol": "CERK",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 181
+    },
+    {
+      "symbol": "CTSG",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 199
+    },
+    {
+      "symbol": "ATP6V1D",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 25
+    },
+    {
+      "symbol": "RIN3",
+      "gene_id": null,
+      "n_cooccurrence": 34,
+      "n_gene_total": 87
+    },
+    {
+      "symbol": "AURKA",
+      "gene_id": "ENSG00000087586",
+      "n_cooccurrence": 3,
+      "n_gene_total": 1839
+    },
+    {
+      "symbol": "TLDC2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 5
+    },
+    {
+      "symbol": "SLC32A1",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 71
+    },
+    {
+      "symbol": "GLA",
+      "gene_id": null,
+      "n_cooccurrence": 22,
+      "n_gene_total": 6914
+    },
+    {
+      "symbol": "SMPD3",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 187
+    },
+    {
+      "symbol": "CDIPT",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 23
+    },
+    {
+      "symbol": "SLC6A2",
+      "gene_id": "ENSG00000103546",
+      "n_cooccurrence": 2,
+      "n_gene_total": 232
+    },
+    {
+      "symbol": "CTSH",
+      "gene_id": "ENSG00000103811",
+      "n_cooccurrence": 17,
+      "n_gene_total": 213
+    },
+    {
+      "symbol": "SLC17A7",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 100
+    },
+    {
+      "symbol": "SGTA",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 87
+    },
+    {
+      "symbol": "CDC37",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 546
+    },
+    {
+      "symbol": "GSK3A",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 118
+    },
+    {
+      "symbol": "PON1",
+      "gene_id": null,
+      "n_cooccurrence": 85,
+      "n_gene_total": 3750
+    },
+    {
+      "symbol": "STX1A",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 391
+    },
+    {
+      "symbol": "BLNK",
+      "gene_id": null,
+      "n_cooccurrence": 9,
+      "n_gene_total": 321
+    },
+    {
+      "symbol": "MPO",
+      "gene_id": "ENSG00000005381",
+      "n_cooccurrence": 77,
+      "n_gene_total": 19681
+    },
+    {
+      "symbol": "ABI3",
+      "gene_id": "ENSG00000108798",
+      "n_cooccurrence": 27,
+      "n_gene_total": 646
+    },
+    {
+      "symbol": "EFNB3",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 66
+    },
+    {
+      "symbol": "VTN",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 329
+    },
+    {
+      "symbol": "CCND1",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 5218
+    },
+    {
+      "symbol": "APOC3",
+      "gene_id": null,
+      "n_cooccurrence": 14,
+      "n_gene_total": 1059
+    },
+    {
+      "symbol": "MVK",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 755
+    },
+    {
+      "symbol": "CDKN1B",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 1046
+    },
+    {
+      "symbol": "KRR1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 37
+    },
+    {
+      "symbol": "FIG4",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 193
+    },
+    {
+      "symbol": "BYSL",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 51
+    },
+    {
+      "symbol": "TMEM30A",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 64
+    },
+    {
+      "symbol": "LAMA4",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 194
+    },
+    {
+      "symbol": "HBEGF",
+      "gene_id": null,
+      "n_cooccurrence": 14,
+      "n_gene_total": 1951
+    },
+    {
+      "symbol": "LTF",
+      "gene_id": null,
+      "n_cooccurrence": 14,
+      "n_gene_total": 1407
+    },
+    {
+      "symbol": "CRBN",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 1055
+    },
+    {
+      "symbol": "NCK2",
+      "gene_id": "ENSG00000071051",
+      "n_cooccurrence": 8,
+      "n_gene_total": 123
+    },
+    {
+      "symbol": "APOB",
+      "gene_id": null,
+      "n_cooccurrence": 99,
+      "n_gene_total": 11561
+    },
+    {
+      "symbol": "NDUFS7",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 83
+    },
+    {
+      "symbol": "AZU1",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 98
+    },
+    {
+      "symbol": "PRTN3",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 119
+    },
+    {
+      "symbol": "GRIN3B",
+      "gene_id": "ENSG00000116032",
+      "n_cooccurrence": 4,
+      "n_gene_total": 47
+    },
+    {
+      "symbol": "ATP6V1B1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 165
+    },
+    {
+      "symbol": "CTSD",
+      "gene_id": null,
+      "n_cooccurrence": 83,
+      "n_gene_total": 867
+    },
+    {
+      "symbol": "APOA1",
+      "gene_id": null,
+      "n_cooccurrence": 77,
+      "n_gene_total": 3771
+    },
+    {
+      "symbol": "NUDCD1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 23
+    },
+    {
+      "symbol": "EGR1",
+      "gene_id": null,
+      "n_cooccurrence": 105,
+      "n_gene_total": 6137
+    },
+    {
+      "symbol": "TARDBP",
+      "gene_id": null,
+      "n_cooccurrence": 67,
+      "n_gene_total": 926
+    },
+    {
+      "symbol": "DDX39A",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 53
+    },
+    {
+      "symbol": "LRP1",
+      "gene_id": null,
+      "n_cooccurrence": 460,
+      "n_gene_total": 2215
+    },
+    {
+      "symbol": "PLCG1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 312
+    },
+    {
+      "symbol": "SNAI1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 1244
+    },
+    {
+      "symbol": "H4C6",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 14
+    },
+    {
+      "symbol": "AARS2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 115
+    },
+    {
+      "symbol": "H1-1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 195
+    },
+    {
+      "symbol": "TREM1",
+      "gene_id": null,
+      "n_cooccurrence": 42,
+      "n_gene_total": 1275
+    },
+    {
+      "symbol": "THOC2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 46
+    },
+    {
+      "symbol": "C3",
+      "gene_id": null,
+      "n_cooccurrence": 440,
+      "n_gene_total": 71049
+    },
+    {
+      "symbol": "CDC25B",
+      "gene_id": "ENSG00000101224",
+      "n_cooccurrence": 3,
+      "n_gene_total": 719
+    },
+    {
+      "symbol": "YEATS4",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 58
+    },
+    {
+      "symbol": "YWHAH",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 98
+    },
+    {
+      "symbol": "LSM8",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 29
+    },
+    {
+      "symbol": "CD68",
+      "gene_id": null,
+      "n_cooccurrence": 253,
+      "n_gene_total": 16760
+    },
+    {
+      "symbol": "NDUFA2",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 57
+    },
+    {
+      "symbol": "APOE",
+      "gene_id": "ENSG00000130203",
+      "n_cooccurrence": 11363,
+      "n_gene_total": 32312
+    },
+    {
+      "symbol": "LSM7",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "NDUFA10",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 79
+    },
+    {
+      "symbol": "HIP1R",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 126
+    },
+    {
+      "symbol": "ATP6V1E1",
+      "gene_id": null,
+      "n_cooccurrence": 9,
+      "n_gene_total": 47
+    },
+    {
+      "symbol": "WDR7",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 32
+    },
+    {
+      "symbol": "BRD8",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 47
+    },
+    {
+      "symbol": "CCNA1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 237
+    },
+    {
+      "symbol": "PLAAT2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 8
+    },
+    {
+      "symbol": "PI4KA",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 103
+    },
+    {
+      "symbol": "NTS",
+      "gene_id": null,
+      "n_cooccurrence": 64,
+      "n_gene_total": 9944
+    },
+    {
+      "symbol": "CCNB1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 1439
+    },
+    {
+      "symbol": "CDK7",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 1020
+    },
+    {
+      "symbol": "SORT1",
+      "gene_id": null,
+      "n_cooccurrence": 25,
+      "n_gene_total": 403
+    },
+    {
+      "symbol": "CABLES1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 57
+    },
+    {
+      "symbol": "APC",
+      "gene_id": null,
+      "n_cooccurrence": 114,
+      "n_gene_total": 33860
+    },
+    {
+      "symbol": "CDK4",
+      "gene_id": "ENSG00000135446",
+      "n_cooccurrence": 42,
+      "n_gene_total": 13677
+    },
+    {
+      "symbol": "SMPD2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 34
+    },
+    {
+      "symbol": "MDM2",
+      "gene_id": null,
+      "n_cooccurrence": 31,
+      "n_gene_total": 12265
+    },
+    {
+      "symbol": "EPC2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 87
+    },
+    {
+      "symbol": "NDUFB5",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 38
+    },
+    {
+      "symbol": "SORL1",
+      "gene_id": "ENSG00000137642",
+      "n_cooccurrence": 351,
+      "n_gene_total": 446
+    },
+    {
+      "symbol": "NDUFAF1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "ADAM10",
+      "gene_id": "ENSG00000137845",
+      "n_cooccurrence": 568,
+      "n_gene_total": 2230
+    },
+    {
+      "symbol": "CCND2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 1025
+    },
+    {
+      "symbol": "GALC",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 840
+    },
+    {
+      "symbol": "NDC80",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 621
+    },
+    {
+      "symbol": "THOC1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 50
+    },
+    {
+      "symbol": "TNFRSF13B",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 214
+    },
+    {
+      "symbol": "SCARB1",
+      "gene_id": "ENSG00000073060",
+      "n_cooccurrence": 5,
+      "n_gene_total": 593
+    },
+    {
+      "symbol": "CDH1",
+      "gene_id": null,
+      "n_cooccurrence": 20,
+      "n_gene_total": 4751
+    },
+    {
+      "symbol": "AARS1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 123
+    },
+    {
+      "symbol": "VAC14",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 104
+    },
+    {
+      "symbol": "CSNK1A1",
+      "gene_id": "ENSG00000113712",
+      "n_cooccurrence": 3,
+      "n_gene_total": 124
+    },
+    {
+      "symbol": "APH1B",
+      "gene_id": "ENSG00000138613",
+      "n_cooccurrence": 44,
+      "n_gene_total": 79
+    },
+    {
+      "symbol": "CCNT1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 32
+    },
+    {
+      "symbol": "PIK3C3",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 384
+    },
+    {
+      "symbol": "CD33",
+      "gene_id": "ENSG00000105383",
+      "n_cooccurrence": 253,
+      "n_gene_total": 4283
+    },
+    {
+      "symbol": "PKMYT1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 190
+    },
+    {
+      "symbol": "LMF1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 168
+    },
+    {
+      "symbol": "AXIN1",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 706
+    },
+    {
+      "symbol": "CREBBP",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 1291
+    },
+    {
+      "symbol": "GNAO1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 281
+    },
+    {
+      "symbol": "TYROBP",
+      "gene_id": null,
+      "n_cooccurrence": 92,
+      "n_gene_total": 448
+    },
+    {
+      "symbol": "CCNE1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 1122
+    },
+    {
+      "symbol": "CDKN2C",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 245
+    },
+    {
+      "symbol": "BPI",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 4119
+    },
+    {
+      "symbol": "GAB1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 725
+    },
+    {
+      "symbol": "EPC1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 147
+    },
+    {
+      "symbol": "ABCA7",
+      "gene_id": "ENSG00000064687",
+      "n_cooccurrence": 344,
+      "n_gene_total": 450
+    },
+    {
+      "symbol": "SLC17A6",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 120
+    },
+    {
+      "symbol": "EP300",
+      "gene_id": null,
+      "n_cooccurrence": 19,
+      "n_gene_total": 1554
+    },
+    {
+      "symbol": "GRIN2D",
+      "gene_id": "ENSG00000105464",
+      "n_cooccurrence": 2,
+      "n_gene_total": 128
+    },
+    {
+      "symbol": "NOTCH3",
+      "gene_id": null,
+      "n_cooccurrence": 60,
+      "n_gene_total": 2708
+    },
+    {
+      "symbol": "BIRC3",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 599
+    },
+    {
+      "symbol": "CD81",
+      "gene_id": null,
+      "n_cooccurrence": 29,
+      "n_gene_total": 2772
+    },
+    {
+      "symbol": "NDUFS3",
+      "gene_id": null,
+      "n_cooccurrence": 18,
+      "n_gene_total": 174
+    },
+    {
+      "symbol": "NGEF",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 34
+    },
+    {
+      "symbol": "CCNT2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 32
+    },
+    {
+      "symbol": "YWHAE",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 370
+    },
+    {
+      "symbol": "PIKFYVE",
+      "gene_id": "ENSG00000115020",
+      "n_cooccurrence": 10,
+      "n_gene_total": 450
+    },
+    {
+      "symbol": "BCHE",
+      "gene_id": "ENSG00000114200",
+      "n_cooccurrence": 1133,
+      "n_gene_total": 3949
+    },
+    {
+      "symbol": "CSTA",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 209
+    },
+    {
+      "symbol": "CP",
+      "gene_id": null,
+      "n_cooccurrence": 450,
+      "n_gene_total": 97401
+    },
+    {
+      "symbol": "ATP6V0A1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 55
+    },
+    {
+      "symbol": "STAT3",
+      "gene_id": null,
+      "n_cooccurrence": 380,
+      "n_gene_total": 44659
+    },
+    {
+      "symbol": "MGLL",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 230
+    },
+    {
+      "symbol": "FBXW11",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 77
+    },
+    {
+      "symbol": "THOC3",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 12
+    },
+    {
+      "symbol": "ENPEP",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 90
+    },
+    {
+      "symbol": "APBA1",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 32
+    },
+    {
+      "symbol": "PRKAR2A",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 77
+    },
+    {
+      "symbol": "TCIRG1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 215
+    },
+    {
+      "symbol": "CHKA",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 158
+    },
+    {
+      "symbol": "ANK1",
+      "gene_id": null,
+      "n_cooccurrence": 20,
+      "n_gene_total": 387
+    },
+    {
+      "symbol": "PRKAR2B",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 101
+    },
+    {
+      "symbol": "CDK6",
+      "gene_id": null,
+      "n_cooccurrence": 12,
+      "n_gene_total": 3858
+    },
+    {
+      "symbol": "GET4",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 54
+    },
+    {
+      "symbol": "SQLE",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 537
+    },
+    {
+      "symbol": "PIK3C2A",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 92
+    },
+    {
+      "symbol": "IDE",
+      "gene_id": null,
+      "n_cooccurrence": 470,
+      "n_gene_total": 6324
+    },
+    {
+      "symbol": "B4GALNT3",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 32
+    },
+    {
+      "symbol": "NDUFA9",
+      "gene_id": "ENSG00000139180",
+      "n_cooccurrence": 5,
+      "n_gene_total": 110
+    },
+    {
+      "symbol": "SNRPF",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 35
+    },
+    {
+      "symbol": "CDK2",
+      "gene_id": null,
+      "n_cooccurrence": 62,
+      "n_gene_total": 9744
+    },
+    {
+      "symbol": "RB1",
+      "gene_id": null,
+      "n_cooccurrence": 61,
+      "n_gene_total": 8160
+    },
+    {
+      "symbol": "PXN",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 306
+    },
+    {
+      "symbol": "UQCRC2",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 173
+    },
+    {
+      "symbol": "NDUFB10",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "NCOR1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 501
+    },
+    {
+      "symbol": "NOB1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 196
+    },
+    {
+      "symbol": "MEP1B",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 37
+    },
+    {
+      "symbol": "TP53",
+      "gene_id": null,
+      "n_cooccurrence": 86,
+      "n_gene_total": 32145
+    },
+    {
+      "symbol": "ERBB2",
+      "gene_id": null,
+      "n_cooccurrence": 31,
+      "n_gene_total": 11621
+    },
+    {
+      "symbol": "SLC6A3",
+      "gene_id": "ENSG00000142319",
+      "n_cooccurrence": 17,
+      "n_gene_total": 734
+    },
+    {
+      "symbol": "REN",
+      "gene_id": null,
+      "n_cooccurrence": 13,
+      "n_gene_total": 2940
+    },
+    {
+      "symbol": "ATP6V1C2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 37
+    },
+    {
+      "symbol": "ATP6V1A",
+      "gene_id": "ENSG00000114573",
+      "n_cooccurrence": 11,
+      "n_gene_total": 136
+    },
+    {
+      "symbol": "ATP10D",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 20
+    },
+    {
+      "symbol": "NDUFS6",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 67
+    },
+    {
+      "symbol": "SKP2",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 1880
+    },
+    {
+      "symbol": "RASA1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 390
+    },
+    {
+      "symbol": "SLC22A3",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 259
+    },
+    {
+      "symbol": "GNA12",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 85
+    },
+    {
+      "symbol": "EGFR",
+      "gene_id": null,
+      "n_cooccurrence": 302,
+      "n_gene_total": 109287
+    },
+    {
+      "symbol": "EPHA1",
+      "gene_id": "ENSG00000146904",
+      "n_cooccurrence": 84,
+      "n_gene_total": 224
+    },
+    {
+      "symbol": "NDUFB11",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 56
+    },
+    {
+      "symbol": "ATP6V1B2",
+      "gene_id": "ENSG00000147416",
+      "n_cooccurrence": 6,
+      "n_gene_total": 95
+    },
+    {
+      "symbol": "BIN3",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 52
+    },
+    {
+      "symbol": "CDKN2B",
+      "gene_id": "ENSG00000147883",
+      "n_cooccurrence": 7,
+      "n_gene_total": 1479
+    },
+    {
+      "symbol": "PAK1",
+      "gene_id": null,
+      "n_cooccurrence": 32,
+      "n_gene_total": 2092
+    },
+    {
+      "symbol": "LAMTOR1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 96
+    },
+    {
+      "symbol": "FADS2",
+      "gene_id": "ENSG00000134824",
+      "n_cooccurrence": 7,
+      "n_gene_total": 991
+    },
+    {
+      "symbol": "ADRA2A",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 397
+    },
+    {
+      "symbol": "MYCN",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 3989
+    },
+    {
+      "symbol": "RIOK2",
+      "gene_id": "ENSG00000058729",
+      "n_cooccurrence": 0,
+      "n_gene_total": 57
+    },
+    {
+      "symbol": "JAZF1",
+      "gene_id": "ENSG00000153814",
+      "n_cooccurrence": 7,
+      "n_gene_total": 328
+    },
+    {
+      "symbol": "OTULIN",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 162
+    },
+    {
+      "symbol": "ATP8B4",
+      "gene_id": "ENSG00000104043",
+      "n_cooccurrence": 8,
+      "n_gene_total": 25
+    },
+    {
+      "symbol": "APP",
+      "gene_id": "ENSG00000142192",
+      "n_cooccurrence": 15472,
+      "n_gene_total": 58391
+    },
+    {
+      "symbol": "PIP4P2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 7
+    },
+    {
+      "symbol": "GNAQ",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 990
+    },
+    {
+      "symbol": "BUB1B",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 530
+    },
+    {
+      "symbol": "PPARG",
+      "gene_id": null,
+      "n_cooccurrence": 56,
+      "n_gene_total": 3870
+    },
+    {
+      "symbol": "HMGCR",
+      "gene_id": "ENSG00000113161",
+      "n_cooccurrence": 52,
+      "n_gene_total": 2596
+    },
+    {
+      "symbol": "CCNB2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 545
+    },
+    {
+      "symbol": "NPC1L1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 865
+    },
+    {
+      "symbol": "AMFR",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 245
+    },
+    {
+      "symbol": "ACE",
+      "gene_id": "ENSG00000159640",
+      "n_cooccurrence": 690,
+      "n_gene_total": 48361
+    },
+    {
+      "symbol": "ATP6V0D1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 51
+    },
+    {
+      "symbol": "CALM3",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 117
+    },
+    {
+      "symbol": "CSTB",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 276
+    },
+    {
+      "symbol": "FCN2",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 150
+    },
+    {
+      "symbol": "GRIN2C",
+      "gene_id": "ENSG00000161509",
+      "n_cooccurrence": 5,
+      "n_gene_total": 78
+    },
+    {
+      "symbol": "BAX",
+      "gene_id": null,
+      "n_cooccurrence": 978,
+      "n_gene_total": 61459
+    },
+    {
+      "symbol": "NCKAP1L",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 52
+    },
+    {
+      "symbol": "NCSTN",
+      "gene_id": null,
+      "n_cooccurrence": 40,
+      "n_gene_total": 159
+    },
+    {
+      "symbol": "CAPN2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 213
+    },
+    {
+      "symbol": "ABI2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 305
+    },
+    {
+      "symbol": "THOC7",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 22
+    },
+    {
+      "symbol": "MASP1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 521
+    },
+    {
+      "symbol": "H2AZ1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 17
+    },
+    {
+      "symbol": "LSM6",
+      "gene_id": "ENSG00000164167",
+      "n_cooccurrence": 0,
+      "n_gene_total": 21
+    },
+    {
+      "symbol": "NPM1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 3368
+    },
+    {
+      "symbol": "CAMLG",
+      "gene_id": "ENSG00000164615",
+      "n_cooccurrence": 0,
+      "n_gene_total": 23
+    },
+    {
+      "symbol": "LIPC",
+      "gene_id": "ENSG00000166035",
+      "n_cooccurrence": 4,
+      "n_gene_total": 645
+    },
+    {
+      "symbol": "VPS35",
+      "gene_id": null,
+      "n_cooccurrence": 67,
+      "n_gene_total": 635
+    },
+    {
+      "symbol": "ANPEP",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 288
+    },
+    {
+      "symbol": "PLK1",
+      "gene_id": "ENSG00000166851",
+      "n_cooccurrence": 10,
+      "n_gene_total": 3705
+    },
+    {
+      "symbol": "PATL1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 32
+    },
+    {
+      "symbol": "MS4A7",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 44
+    },
+    {
+      "symbol": "RUNX1",
+      "gene_id": null,
+      "n_cooccurrence": 20,
+      "n_gene_total": 5416
+    },
+    {
+      "symbol": "TPX2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 849
+    },
+    {
+      "symbol": "SNRPD1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "NOD2",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 3803
+    },
+    {
+      "symbol": "AXL",
+      "gene_id": "ENSG00000167601",
+      "n_cooccurrence": 50,
+      "n_gene_total": 3520
+    },
+    {
+      "symbol": "TSR1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 122
+    },
+    {
+      "symbol": "BIRC5",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 1414
+    },
+    {
+      "symbol": "CYP7A1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 2259
+    },
+    {
+      "symbol": "LSM3",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 37
+    },
+    {
+      "symbol": "ATP6V1G2",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 34
+    },
+    {
+      "symbol": "RNASE3",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 70
+    },
+    {
+      "symbol": "BUB1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 1121
+    },
+    {
+      "symbol": "AXIN2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 1588
+    },
+    {
+      "symbol": "AURKC",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 128
+    },
+    {
+      "symbol": "TMED10",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 74
+    },
+    {
+      "symbol": "ACHE",
+      "gene_id": "ENSG00000087085",
+      "n_cooccurrence": 4623,
+      "n_gene_total": 24552
+    },
+    {
+      "symbol": "H2AC8",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 1
+    },
+    {
+      "symbol": "CDK5R2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 21
+    },
+    {
+      "symbol": "THOP1",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 43
+    },
+    {
+      "symbol": "YWHAG",
+      "gene_id": null,
+      "n_cooccurrence": 14,
+      "n_gene_total": 156
+    },
+    {
+      "symbol": "UQCRFS1",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 89
+    },
+    {
+      "symbol": "GPR37",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 188
+    },
+    {
+      "symbol": "TSPAN5",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 60
+    },
+    {
+      "symbol": "TUT1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 30
+    },
+    {
+      "symbol": "CLTB",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 76
+    },
+    {
+      "symbol": "UQCRH",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 58
+    },
+    {
+      "symbol": "PRKACA",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 485
+    },
+    {
+      "symbol": "CD34",
+      "gene_id": null,
+      "n_cooccurrence": 36,
+      "n_gene_total": 42156
+    },
+    {
+      "symbol": "LSM1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 211
+    },
+    {
+      "symbol": "ATP8B3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 22
+    },
+    {
+      "symbol": "MS4A10",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 2
+    },
+    {
+      "symbol": "GGA2",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 120
+    },
+    {
+      "symbol": "CD7",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 2980
+    },
+    {
+      "symbol": "ELMO1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 264
+    },
+    {
+      "symbol": "CD19",
+      "gene_id": null,
+      "n_cooccurrence": 19,
+      "n_gene_total": 18904
+    },
+    {
+      "symbol": "AURKB",
+      "gene_id": "ENSG00000178999",
+      "n_cooccurrence": 2,
+      "n_gene_total": 805
+    },
+    {
+      "symbol": "PAK2",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 622
+    },
+    {
+      "symbol": "GBA",
+      "gene_id": null,
+      "n_cooccurrence": 140,
+      "n_gene_total": 3061
+    },
+    {
+      "symbol": "RNF31",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 77
+    },
+    {
+      "symbol": "CLU",
+      "gene_id": "ENSG00000120885",
+      "n_cooccurrence": 411,
+      "n_gene_total": 1563
+    },
+    {
+      "symbol": "PRPF3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 62
+    },
+    {
+      "symbol": "BIN1",
+      "gene_id": "ENSG00000136717",
+      "n_cooccurrence": 373,
+      "n_gene_total": 768
+    },
+    {
+      "symbol": "SLC17A8",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 51
+    },
+    {
+      "symbol": "CYC1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 681
+    },
+    {
+      "symbol": "PSAPL1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 10
+    },
+    {
+      "symbol": "APOL1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 1205
+    },
+    {
+      "symbol": "GYS1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 247
+    },
+    {
+      "symbol": "RUVBL1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 260
+    },
+    {
+      "symbol": "CDK5R1",
+      "gene_id": "ENSG00000176749",
+      "n_cooccurrence": 15,
+      "n_gene_total": 94
+    },
+    {
+      "symbol": "BACE1",
+      "gene_id": null,
+      "n_cooccurrence": 3309,
+      "n_gene_total": 4293
+    },
+    {
+      "symbol": "BID",
+      "gene_id": null,
+      "n_cooccurrence": 99,
+      "n_gene_total": 15020
+    },
+    {
+      "symbol": "AGTRAP",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 46
+    },
+    {
+      "symbol": "PLAAT3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 31
+    },
+    {
+      "symbol": "WIPF2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 18
+    },
+    {
+      "symbol": "ATP11B",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "CDC25C",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 1525
+    },
+    {
+      "symbol": "H2BC4",
+      "gene_id": "ENSG00000180596",
+      "n_cooccurrence": 0,
+      "n_gene_total": 5
+    },
+    {
+      "symbol": "HMGCS1",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 337
+    },
+    {
+      "symbol": "PPP2R1A",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 254
+    },
+    {
+      "symbol": "GSK3B",
+      "gene_id": "ENSG00000082701",
+      "n_cooccurrence": 120,
+      "n_gene_total": 1099
+    },
+    {
+      "symbol": "PPP2R2A",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 141
+    },
+    {
+      "symbol": "MTMR4",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 31
+    },
+    {
+      "symbol": "RNF40",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 99
+    },
+    {
+      "symbol": "PSEN1",
+      "gene_id": "ENSG00000080815",
+      "n_cooccurrence": 1490,
+      "n_gene_total": 1764
+    },
+    {
+      "symbol": "THOC6",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 34
+    },
+    {
+      "symbol": "NDUFV2",
+      "gene_id": "ENSG00000178127",
+      "n_cooccurrence": 9,
+      "n_gene_total": 150
+    },
+    {
+      "symbol": "IL3RA",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 101
+    },
+    {
+      "symbol": "SLC5A2",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 211
+    },
+    {
+      "symbol": "EFNA5",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 105
+    },
+    {
+      "symbol": "ATP6V0C",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 90
+    },
+    {
+      "symbol": "NDUFA12",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 59
+    },
+    {
+      "symbol": "GAS6",
+      "gene_id": null,
+      "n_cooccurrence": 19,
+      "n_gene_total": 1430
+    },
+    {
+      "symbol": "H2AC20",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 7
+    },
+    {
+      "symbol": "GRIN2A",
+      "gene_id": "ENSG00000183454",
+      "n_cooccurrence": 20,
+      "n_gene_total": 623
+    },
+    {
+      "symbol": "ATP11C",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 76
+    },
+    {
+      "symbol": "UQCR10",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 36
+    },
+    {
+      "symbol": "SMAD3",
+      "gene_id": null,
+      "n_cooccurrence": 35,
+      "n_gene_total": 9470
+    },
+    {
+      "symbol": "PLA2G6",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 512
+    },
+    {
+      "symbol": "NFAM1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 26
+    },
+    {
+      "symbol": "NDEL1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 192
+    },
+    {
+      "symbol": "ERCC6L",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 56
+    },
+    {
+      "symbol": "BMP2K",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 47
+    },
+    {
+      "symbol": "WASF3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 68
+    },
+    {
+      "symbol": "GHRL",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 314
+    },
+    {
+      "symbol": "HSP90AA1",
+      "gene_id": null,
+      "n_cooccurrence": 52,
+      "n_gene_total": 1517
+    },
+    {
+      "symbol": "ENTPD5",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 63
+    },
+    {
+      "symbol": "CENPA",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 1339
+    },
+    {
+      "symbol": "HJV",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 367
+    },
+    {
+      "symbol": "CHAT",
+      "gene_id": null,
+      "n_cooccurrence": 644,
+      "n_gene_total": 11257
+    },
+    {
+      "symbol": "NLRP3",
+      "gene_id": null,
+      "n_cooccurrence": 1105,
+      "n_gene_total": 29514
+    },
+    {
+      "symbol": "LIMS1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 67
+    },
+    {
+      "symbol": "SARNP",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 12
+    },
+    {
+      "symbol": "PNPLA2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 377
+    },
+    {
+      "symbol": "TARS3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 1
+    },
+    {
+      "symbol": "MS4A4A",
+      "gene_id": null,
+      "n_cooccurrence": 32,
+      "n_gene_total": 103
+    },
+    {
+      "symbol": "FOXO3",
+      "gene_id": "ENSG00000118689",
+      "n_cooccurrence": 44,
+      "n_gene_total": 2665
+    },
+    {
+      "symbol": "SMPD1",
+      "gene_id": "ENSG00000166311",
+      "n_cooccurrence": 5,
+      "n_gene_total": 382
+    },
+    {
+      "symbol": "MAPT",
+      "gene_id": null,
+      "n_cooccurrence": 1017,
+      "n_gene_total": 2843
+    },
+    {
+      "symbol": "LRRC25",
+      "gene_id": "ENSG00000175489",
+      "n_cooccurrence": 4,
+      "n_gene_total": 34
+    },
+    {
+      "symbol": "H2AC7",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 3
+    },
+    {
+      "symbol": "PTK2",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 900
+    },
+    {
+      "symbol": "SMAD4",
+      "gene_id": null,
+      "n_cooccurrence": 17,
+      "n_gene_total": 6376
+    },
+    {
+      "symbol": "ENSA",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 131
+    },
+    {
+      "symbol": "RPS2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 453
+    },
+    {
+      "symbol": "RSC1A1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 14
+    },
+    {
+      "symbol": "SLPI",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 1049
+    },
+    {
+      "symbol": "PDZK1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 324
+    },
+    {
+      "symbol": "FOXM1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 2882
+    },
+    {
+      "symbol": "DOK7",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 243
+    },
+    {
+      "symbol": "FIBP",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 42
+    },
+    {
+      "symbol": "INSIG1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 445
+    },
+    {
+      "symbol": "CTSL",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 618
+    },
+    {
+      "symbol": "VAPA",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 492
+    },
+    {
+      "symbol": "CTSB",
+      "gene_id": "ENSG00000164733",
+      "n_cooccurrence": 53,
+      "n_gene_total": 1126
+    },
+    {
+      "symbol": "DLG1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 377
+    },
+    {
+      "symbol": "MTMR2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 139
+    },
+    {
+      "symbol": "FYN",
+      "gene_id": null,
+      "n_cooccurrence": 216,
+      "n_gene_total": 3766
+    },
+    {
+      "symbol": "ELOVL2",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 453
+    },
+    {
+      "symbol": "C5AR1",
+      "gene_id": null,
+      "n_cooccurrence": 25,
+      "n_gene_total": 709
+    },
+    {
+      "symbol": "SREBF1",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 1095
+    },
+    {
+      "symbol": "AMPH",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 1610
+    },
+    {
+      "symbol": "RBCK1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 118
+    },
+    {
+      "symbol": "FDPS",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 1323
+    },
+    {
+      "symbol": "GM2A",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 98
+    },
+    {
+      "symbol": "CX3CR1",
+      "gene_id": null,
+      "n_cooccurrence": 150,
+      "n_gene_total": 3982
+    },
+    {
+      "symbol": "H2AC13",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 2
+    },
+    {
+      "symbol": "FUT4",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 189
+    },
+    {
+      "symbol": "AP2A1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "CD163",
+      "gene_id": null,
+      "n_cooccurrence": 42,
+      "n_gene_total": 7582
+    },
+    {
+      "symbol": "XRCC6",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 201
+    },
+    {
+      "symbol": "CD2AP",
+      "gene_id": null,
+      "n_cooccurrence": 128,
+      "n_gene_total": 596
+    },
+    {
+      "symbol": "ATP6V1H",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 44
+    },
+    {
+      "symbol": "RXRG",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 160
+    },
+    {
+      "symbol": "TRRAP",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 260
+    },
+    {
+      "symbol": "CES1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 704
+    },
+    {
+      "symbol": "DPP4",
+      "gene_id": null,
+      "n_cooccurrence": 102,
+      "n_gene_total": 6976
+    },
+    {
+      "symbol": "NCKAP1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 97
+    },
+    {
+      "symbol": "SREBF2",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 372
+    },
+    {
+      "symbol": "COMT",
+      "gene_id": null,
+      "n_cooccurrence": 94,
+      "n_gene_total": 6427
+    },
+    {
+      "symbol": "MT-CYB",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 171
+    },
+    {
+      "symbol": "SGMS1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 84
+    },
+    {
+      "symbol": "DRD2",
+      "gene_id": null,
+      "n_cooccurrence": 34,
+      "n_gene_total": 3248
+    },
+    {
+      "symbol": "ABCG1",
+      "gene_id": null,
+      "n_cooccurrence": 57,
+      "n_gene_total": 1820
+    },
+    {
+      "symbol": "GRIN3A",
+      "gene_id": "ENSG00000198785",
+      "n_cooccurrence": 6,
+      "n_gene_total": 98
+    },
+    {
+      "symbol": "AGT",
+      "gene_id": null,
+      "n_cooccurrence": 17,
+      "n_gene_total": 3683
+    },
+    {
+      "symbol": "H2AW",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 0
+    },
+    {
+      "symbol": "H3-4",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 77
+    },
+    {
+      "symbol": "PSEN2",
+      "gene_id": "ENSG00000143801",
+      "n_cooccurrence": 633,
+      "n_gene_total": 755
+    },
+    {
+      "symbol": "IARS2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 46
+    },
+    {
+      "symbol": "SLC22A2",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 263
+    },
+    {
+      "symbol": "CR1",
+      "gene_id": "ENSG00000203710",
+      "n_cooccurrence": 285,
+      "n_gene_total": 4620
+    },
+    {
+      "symbol": "MDM4",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 759
+    },
+    {
+      "symbol": "GPR37L1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 78
+    },
+    {
+      "symbol": "PLA2G4A",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 329
+    },
+    {
+      "symbol": "LTV1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 45
+    },
+    {
+      "symbol": "SGK1",
+      "gene_id": null,
+      "n_cooccurrence": 33,
+      "n_gene_total": 1841
+    },
+    {
+      "symbol": "APOA2",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 419
+    },
+    {
+      "symbol": "NDUFS2",
+      "gene_id": "ENSG00000158864",
+      "n_cooccurrence": 1,
+      "n_gene_total": 154
+    },
+    {
+      "symbol": "EFNA1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 160
+    },
+    {
+      "symbol": "EFNA3",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 117
+    },
+    {
+      "symbol": "GLRX3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 45
+    },
+    {
+      "symbol": "CHTOP",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 35
+    },
+    {
+      "symbol": "PI4KB",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 144
+    },
+    {
+      "symbol": "CTSS",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 864
+    },
+    {
+      "symbol": "TARS2",
+      "gene_id": "ENSG00000143374",
+      "n_cooccurrence": 0,
+      "n_gene_total": 34
+    },
+    {
+      "symbol": "APH1A",
+      "gene_id": null,
+      "n_cooccurrence": 37,
+      "n_gene_total": 79
+    },
+    {
+      "symbol": "H2AC18",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 6
+    },
+    {
+      "symbol": "PNLIP",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 82
+    },
+    {
+      "symbol": "HMGCS2",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 505
+    },
+    {
+      "symbol": "UBL4A",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 46
+    },
+    {
+      "symbol": "GNAI3",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 112
+    },
+    {
+      "symbol": "BTRC",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 168
+    },
+    {
+      "symbol": "SCD",
+      "gene_id": null,
+      "n_cooccurrence": 1026,
+      "n_gene_total": 22488
+    },
+    {
+      "symbol": "MTM1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 369
+    },
+    {
+      "symbol": "PI4K2A",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 55
+    },
+    {
+      "symbol": "PRKACB",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 203
+    },
+    {
+      "symbol": "ELOVL5",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 420
+    },
+    {
+      "symbol": "FRAT1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 86
+    },
+    {
+      "symbol": "XPNPEP2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 44
+    },
+    {
+      "symbol": "JUN",
+      "gene_id": null,
+      "n_cooccurrence": 673,
+      "n_gene_total": 42128
+    },
+    {
+      "symbol": "GRIN1",
+      "gene_id": "ENSG00000176884",
+      "n_cooccurrence": 23,
+      "n_gene_total": 472
+    },
+    {
+      "symbol": "NPDC1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 45
+    },
+    {
+      "symbol": "EPS15",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 611
+    },
+    {
+      "symbol": "BMPR1A",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 796
+    },
+    {
+      "symbol": "TSPAN14",
+      "gene_id": null,
+      "n_cooccurrence": 18,
+      "n_gene_total": 52
+    },
+    {
+      "symbol": "DMAP1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 71
+    },
+    {
+      "symbol": "CDC20",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 1822
+    },
+    {
+      "symbol": "CTSA",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 729
+    },
+    {
+      "symbol": "YWHAB",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 125
+    },
+    {
+      "symbol": "DNM1",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 321
+    },
+    {
+      "symbol": "NDUFS5",
+      "gene_id": "ENSG00000168653",
+      "n_cooccurrence": 5,
+      "n_gene_total": 38
+    },
+    {
+      "symbol": "CCND3",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 424
+    },
+    {
+      "symbol": "YRDC",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 52
+    },
+    {
+      "symbol": "CDCA8",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 235
+    },
+    {
+      "symbol": "MEAF6",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 41
+    },
+    {
+      "symbol": "TREM2",
+      "gene_id": "ENSG00000095970",
+      "n_cooccurrence": 1427,
+      "n_gene_total": 3198
+    },
+    {
+      "symbol": "CDK9",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 1691
+    },
+    {
+      "symbol": "TSPAN15",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 51
+    },
+    {
+      "symbol": "SRC",
+      "gene_id": null,
+      "n_cooccurrence": 288,
+      "n_gene_total": 38309
+    },
+    {
+      "symbol": "NDUFA8",
+      "gene_id": "ENSG00000119421",
+      "n_cooccurrence": 0,
+      "n_gene_total": 47
+    },
+    {
+      "symbol": "MBL2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 945
+    },
+    {
+      "symbol": "SLC18A3",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 51
+    },
+    {
+      "symbol": "UGCG",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 188
+    },
+    {
+      "symbol": "ITPR3",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 272
+    },
+    {
+      "symbol": "DLG3",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 95
+    },
+    {
+      "symbol": "RXRB",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 115
+    },
+    {
+      "symbol": "ABCA1",
+      "gene_id": null,
+      "n_cooccurrence": 320,
+      "n_gene_total": 5332
+    },
+    {
+      "symbol": "HLA-DQB1",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 2942
+    },
+    {
+      "symbol": "NOTCH4",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 790
+    },
+    {
+      "symbol": "VARS1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 14
+    },
+    {
+      "symbol": "SYK",
+      "gene_id": null,
+      "n_cooccurrence": 110,
+      "n_gene_total": 5569
+    },
+    {
+      "symbol": "MASTL",
+      "gene_id": "ENSG00000120539",
+      "n_cooccurrence": 0,
+      "n_gene_total": 105
+    },
+    {
+      "symbol": "AIF1",
+      "gene_id": null,
+      "n_cooccurrence": 27,
+      "n_gene_total": 604
+    },
+    {
+      "symbol": "BCL2L1",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 915
+    },
+    {
+      "symbol": "HLA-C",
+      "gene_id": null,
+      "n_cooccurrence": 9,
+      "n_gene_total": 3696
+    },
+    {
+      "symbol": "FLOT1",
+      "gene_id": null,
+      "n_cooccurrence": 6,
+      "n_gene_total": 184
+    },
+    {
+      "symbol": "UBQLN1",
+      "gene_id": null,
+      "n_cooccurrence": 32,
+      "n_gene_total": 135
+    },
+    {
+      "symbol": "HLA-E",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 1444
+    },
+    {
+      "symbol": "H2AC6",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 7
+    },
+    {
+      "symbol": "MAOB",
+      "gene_id": null,
+      "n_cooccurrence": 493,
+      "n_gene_total": 4178
+    },
+    {
+      "symbol": "GPCPD1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 39
+    },
+    {
+      "symbol": "CSNK1A1L",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 4
+    },
+    {
+      "symbol": "DDX58",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 355
+    },
+    {
+      "symbol": "BRCA2",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 13531
+    },
+    {
+      "symbol": "RPS6",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 1070
+    },
+    {
+      "symbol": "NLN",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 756
+    },
+    {
+      "symbol": "TH",
+      "gene_id": null,
+      "n_cooccurrence": 395,
+      "n_gene_total": 83390
+    },
+    {
+      "symbol": "CD99",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 2373
+    },
+    {
+      "symbol": "SIRPB1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 44
+    },
+    {
+      "symbol": "ATP8A2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 98
+    },
+    {
+      "symbol": "ATP8A1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 59
+    },
+    {
+      "symbol": "ASAH1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 268
+    },
+    {
+      "symbol": "GGA1",
+      "gene_id": null,
+      "n_cooccurrence": 17,
+      "n_gene_total": 209
+    },
+    {
+      "symbol": "YWHAQ",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 55
+    },
+    {
+      "symbol": "GNG7",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 100
+    },
+    {
+      "symbol": "CD9",
+      "gene_id": null,
+      "n_cooccurrence": 32,
+      "n_gene_total": 3508
+    },
+    {
+      "symbol": "COLQ",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 244
+    },
+    {
+      "symbol": "FAM83H",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 165
+    },
+    {
+      "symbol": "FAM83G",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 27
+    },
+    {
+      "symbol": "RNF20",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 193
+    },
+    {
+      "symbol": "DNM2",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 353
+    },
+    {
+      "symbol": "EP400",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 105
+    },
+    {
+      "symbol": "CCNK",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 28
+    },
+    {
+      "symbol": "LAIR1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 298
+    },
+    {
+      "symbol": "TFRC",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 1112
+    },
+    {
+      "symbol": "WIPF1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 47
+    },
+    {
+      "symbol": "GRB2",
+      "gene_id": null,
+      "n_cooccurrence": 42,
+      "n_gene_total": 3693
+    },
+    {
+      "symbol": "WASF1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 43
+    },
+    {
+      "symbol": "PRKAR1A",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 704
+    },
+    {
+      "symbol": "DBH",
+      "gene_id": null,
+      "n_cooccurrence": 28,
+      "n_gene_total": 3467
+    },
+    {
+      "symbol": "LGMN",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 170
+    },
+    {
+      "symbol": "BCL2L11",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 436
+    },
+    {
+      "symbol": "PICALM",
+      "gene_id": "ENSG00000073921",
+      "n_cooccurrence": 315,
+      "n_gene_total": 450
+    },
+    {
+      "symbol": "PRCP",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 184
+    },
+    {
+      "symbol": "PLXNA1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 110
+    },
+    {
+      "symbol": "HMMR",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 345
+    },
+    {
+      "symbol": "PROS1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 421
+    },
+    {
+      "symbol": "LIPF",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 605
+    },
+    {
+      "symbol": "LARS1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 44
+    },
+    {
+      "symbol": "CFI",
+      "gene_id": null,
+      "n_cooccurrence": 53,
+      "n_gene_total": 10286
+    },
+    {
+      "symbol": "SGMS2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 67
+    },
+    {
+      "symbol": "INCENP",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 362
+    },
+    {
+      "symbol": "TGFB1I1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 54
+    },
+    {
+      "symbol": "PSAP",
+      "gene_id": "ENSG00000197746",
+      "n_cooccurrence": 18,
+      "n_gene_total": 723
+    },
+    {
+      "symbol": "GPT",
+      "gene_id": null,
+      "n_cooccurrence": 52,
+      "n_gene_total": 11506
+    },
+    {
+      "symbol": "FZR1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 102
+    },
+    {
+      "symbol": "CDK1",
+      "gene_id": "ENSG00000170312",
+      "n_cooccurrence": 35,
+      "n_gene_total": 7194
+    },
+    {
+      "symbol": "LAT",
+      "gene_id": null,
+      "n_cooccurrence": 14,
+      "n_gene_total": 5444
+    },
+    {
+      "symbol": "YWHAZ",
+      "gene_id": null,
+      "n_cooccurrence": 33,
+      "n_gene_total": 684
+    },
+    {
+      "symbol": "ITGB1",
+      "gene_id": null,
+      "n_cooccurrence": 18,
+      "n_gene_total": 1408
+    },
+    {
+      "symbol": "TMEM106B",
+      "gene_id": null,
+      "n_cooccurrence": 102,
+      "n_gene_total": 344
+    },
+    {
+      "symbol": "SLC29A4",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 45
+    },
+    {
+      "symbol": "PTK2B",
+      "gene_id": "ENSG00000120899",
+      "n_cooccurrence": 67,
+      "n_gene_total": 241
+    },
+    {
+      "symbol": "PIP4P1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 5
+    },
+    {
+      "symbol": "BCL2",
+      "gene_id": null,
+      "n_cooccurrence": 1064,
+      "n_gene_total": 89630
+    },
+    {
+      "symbol": "CST3",
+      "gene_id": null,
+      "n_cooccurrence": 55,
+      "n_gene_total": 285
+    },
+    {
+      "symbol": "SHARPIN",
+      "gene_id": "ENSG00000179526",
+      "n_cooccurrence": 20,
+      "n_gene_total": 249
+    },
+    {
+      "symbol": "COLEC12",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 66
+    },
+    {
+      "symbol": "PLA2G2A",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 335
+    },
+    {
+      "symbol": "CHKB",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 91
+    },
+    {
+      "symbol": "MTMR3",
+      "gene_id": "ENSG00000100330",
+      "n_cooccurrence": 1,
+      "n_gene_total": 67
+    },
+    {
+      "symbol": "CDKN1A",
+      "gene_id": "ENSG00000124762",
+      "n_cooccurrence": 27,
+      "n_gene_total": 3443
+    },
+    {
+      "symbol": "NCOA1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 283
+    },
+    {
+      "symbol": "PPARA",
+      "gene_id": null,
+      "n_cooccurrence": 19,
+      "n_gene_total": 1403
+    },
+    {
+      "symbol": "PRKAR1B",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 51
+    },
+    {
+      "symbol": "TF",
+      "gene_id": null,
+      "n_cooccurrence": 267,
+      "n_gene_total": 36355
+    },
+    {
+      "symbol": "ADRA2C",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 101
+    },
+    {
+      "symbol": "SMPD4",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 44
+    },
+    {
+      "symbol": "CHN1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 110
+    },
+    {
+      "symbol": "LRRTM4",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 52
+    },
+    {
+      "symbol": "SLC18A1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 60
+    },
+    {
+      "symbol": "TARS1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 22
+    },
+    {
+      "symbol": "ACE2",
+      "gene_id": null,
+      "n_cooccurrence": 115,
+      "n_gene_total": 14726
+    },
+    {
+      "symbol": "PTPN6",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 340
+    },
+    {
+      "symbol": "BCAR1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 167
+    },
+    {
+      "symbol": "PILRB",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 38
+    },
+    {
+      "symbol": "NDUFS1",
+      "gene_id": "ENSG00000023228",
+      "n_cooccurrence": 1,
+      "n_gene_total": 236
+    },
+    {
+      "symbol": "CDC7",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 649
+    },
+    {
+      "symbol": "PLA2G10",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 58
+    },
+    {
+      "symbol": "C4A",
+      "gene_id": null,
+      "n_cooccurrence": 21,
+      "n_gene_total": 1976
+    },
+    {
+      "symbol": "TNF",
+      "gene_id": null,
+      "n_cooccurrence": 3124,
+      "n_gene_total": 264963
+    },
+    {
+      "symbol": "AGTR1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 785
+    },
+    {
+      "symbol": "CDK12",
+      "gene_id": "ENSG00000167258",
+      "n_cooccurrence": 2,
+      "n_gene_total": 766
+    },
+    {
+      "symbol": "HLA-B",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 8668
+    },
+    {
+      "symbol": "PRNP",
+      "gene_id": null,
+      "n_cooccurrence": 167,
+      "n_gene_total": 2183
+    },
+    {
+      "symbol": "NCOA2",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 407
+    },
+    {
+      "symbol": "PPP2R2D",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 33
+    },
+    {
+      "symbol": "GNA13",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 158
+    },
+    {
+      "symbol": "SHC1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 294
+    },
+    {
+      "symbol": "TREML1",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 32
+    },
+    {
+      "symbol": "AP2M1",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 98
+    },
+    {
+      "symbol": "CDC45",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 648
+    },
+    {
+      "symbol": "PHOSPHO1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 128
+    },
+    {
+      "symbol": "PNPLA6",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 123
+    },
+    {
+      "symbol": "SYNJ1",
+      "gene_id": null,
+      "n_cooccurrence": 31,
+      "n_gene_total": 187
+    },
+    {
+      "symbol": "CDK3",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 136
+    },
+    {
+      "symbol": "CDKN1C",
+      "gene_id": "ENSG00000129757",
+      "n_cooccurrence": 1,
+      "n_gene_total": 687
+    },
+    {
+      "symbol": "EFNA4",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 70
+    },
+    {
+      "symbol": "C4B",
+      "gene_id": null,
+      "n_cooccurrence": 42,
+      "n_gene_total": 2624
+    },
+    {
+      "symbol": "DDX39B",
+      "gene_id": "ENSG00000198563",
+      "n_cooccurrence": 1,
+      "n_gene_total": 86
+    },
+    {
+      "symbol": "CFB",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 1783
+    },
+    {
+      "symbol": "SPATA2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 55
+    },
+    {
+      "symbol": "NCK1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 238
+    },
+    {
+      "symbol": "HFE",
+      "gene_id": "ENSG00000010704",
+      "n_cooccurrence": 55,
+      "n_gene_total": 4139
+    },
+    {
+      "symbol": "PPP2CA",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 190
+    },
+    {
+      "symbol": "MME",
+      "gene_id": "ENSG00000196549",
+      "n_cooccurrence": 32,
+      "n_gene_total": 3019
+    },
+    {
+      "symbol": "TREML2",
+      "gene_id": null,
+      "n_cooccurrence": 18,
+      "n_gene_total": 49
+    },
+    {
+      "symbol": "CDKN2A",
+      "gene_id": "ENSG00000147889",
+      "n_cooccurrence": 27,
+      "n_gene_total": 8337
+    },
+    {
+      "symbol": "ADAM9",
+      "gene_id": null,
+      "n_cooccurrence": 37,
+      "n_gene_total": 521
+    },
+    {
+      "symbol": "RXRA",
+      "gene_id": null,
+      "n_cooccurrence": 9,
+      "n_gene_total": 530
+    },
+    {
+      "symbol": "CDK5",
+      "gene_id": "ENSG00000164885",
+      "n_cooccurrence": 720,
+      "n_gene_total": 3336
+    },
+    {
+      "symbol": "THOC5",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 63
+    },
+    {
+      "symbol": "ATP11A",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 85
+    },
+    {
+      "symbol": "TFR2",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 517
+    },
+    {
+      "symbol": "ALYREF",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 245
+    },
+    {
+      "symbol": "CR1L",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 19
+    },
+    {
+      "symbol": "INPP4B",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 240
+    },
+    {
+      "symbol": "HARS1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 17
+    },
+    {
+      "symbol": "CEP192",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 104
+    },
+    {
+      "symbol": "PIK3R1",
+      "gene_id": null,
+      "n_cooccurrence": 19,
+      "n_gene_total": 1477
+    },
+    {
+      "symbol": "LYN",
+      "gene_id": null,
+      "n_cooccurrence": 25,
+      "n_gene_total": 3012
+    },
+    {
+      "symbol": "GRIA1",
+      "gene_id": null,
+      "n_cooccurrence": 12,
+      "n_gene_total": 356
+    },
+    {
+      "symbol": "CLINT1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 24
+    },
+    {
+      "symbol": "ATP6V1C1",
+      "gene_id": "ENSG00000155097",
+      "n_cooccurrence": 2,
+      "n_gene_total": 46
+    },
+    {
+      "symbol": "IKBKB",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 398
+    },
+    {
+      "symbol": "LPXN",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 44
+    },
+    {
+      "symbol": "CAPN1",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 369
+    },
+    {
+      "symbol": "BRK1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 63
+    },
+    {
+      "symbol": "PNLIPRP1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 18
+    },
+    {
+      "symbol": "MS4A6A",
+      "gene_id": "ENSG00000110077",
+      "n_cooccurrence": 91,
+      "n_gene_total": 142
+    },
+    {
+      "symbol": "ARHGAP45",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 12
+    },
+    {
+      "symbol": "HOMER3",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 92
+    },
+    {
+      "symbol": "PDYN",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 452
+    },
+    {
+      "symbol": "VARS2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 46
+    },
+    {
+      "symbol": "C2CD5",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 10
+    },
+    {
+      "symbol": "RRP12",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 39
+    },
+    {
+      "symbol": "ATP10A",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 60
+    },
+    {
+      "symbol": "TMEM30B",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 18
+    },
+    {
+      "symbol": "GSKIP",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 40
+    },
+    {
+      "symbol": "AKT1",
+      "gene_id": null,
+      "n_cooccurrence": 160,
+      "n_gene_total": 10411
+    },
+    {
+      "symbol": "BLID",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 29
+    },
+    {
+      "symbol": "LDLR",
+      "gene_id": null,
+      "n_cooccurrence": 168,
+      "n_gene_total": 8350
+    },
+    {
+      "symbol": "ARPP19",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 100
+    },
+    {
+      "symbol": "SCRT1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 18
+    },
+    {
+      "symbol": "NDUFAB1",
+      "gene_id": "ENSG00000004779",
+      "n_cooccurrence": 9,
+      "n_gene_total": 69
+    },
+    {
+      "symbol": "POLR2A",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 261
+    },
+    {
+      "symbol": "MXRA7",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 31
+    },
+    {
+      "symbol": "APOC1",
+      "gene_id": "ENSG00000130208",
+      "n_cooccurrence": 95,
+      "n_gene_total": 541
+    },
+    {
+      "symbol": "ELANE",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 499
+    },
+    {
+      "symbol": "GET3",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 100
+    },
+    {
+      "symbol": "APOC2",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 434
+    },
+    {
+      "symbol": "APOC4",
+      "gene_id": null,
+      "n_cooccurrence": 7,
+      "n_gene_total": 57
+    },
+    {
+      "symbol": "MBTD1",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 36
+    },
+    {
+      "symbol": "PSENEN",
+      "gene_id": null,
+      "n_cooccurrence": 12,
+      "n_gene_total": 72
+    },
+    {
+      "symbol": "SUPT5H",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 40
+    },
+    {
+      "symbol": "HAMP",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 888
+    },
+    {
+      "symbol": "VAV1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 779
+    },
+    {
+      "symbol": "RPS5",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 235
+    },
+    {
+      "symbol": "FBXW7",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 1602
+    },
+    {
+      "symbol": "APBB1",
+      "gene_id": null,
+      "n_cooccurrence": 15,
+      "n_gene_total": 38
+    },
+    {
+      "symbol": "GRIN2B",
+      "gene_id": "ENSG00000273079",
+      "n_cooccurrence": 40,
+      "n_gene_total": 699
+    },
+    {
+      "symbol": "BIRC2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 239
+    },
+    {
+      "symbol": "NR1H3",
+      "gene_id": null,
+      "n_cooccurrence": 9,
+      "n_gene_total": 299
+    },
+    {
+      "symbol": "NOS1",
+      "gene_id": null,
+      "n_cooccurrence": 23,
+      "n_gene_total": 1225
+    },
+    {
+      "symbol": "AKAP1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 122
+    },
+    {
+      "symbol": "SIRPA",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 261
+    },
+    {
+      "symbol": "MYC",
+      "gene_id": null,
+      "n_cooccurrence": 166,
+      "n_gene_total": 52107
+    },
+    {
+      "symbol": "CLTC",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 257
+    },
+    {
+      "symbol": "CYFIP2",
+      "gene_id": null,
+      "n_cooccurrence": 8,
+      "n_gene_total": 153
+    },
+    {
+      "symbol": "NCAM1",
+      "gene_id": null,
+      "n_cooccurrence": 21,
+      "n_gene_total": 633
+    },
+    {
+      "symbol": "ADRA2B",
+      "gene_id": "ENSG00000274286",
+      "n_cooccurrence": 2,
+      "n_gene_total": 141
+    },
+    {
+      "symbol": "CYFIP1",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 217
+    },
+    {
+      "symbol": "CCNA2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 955
+    },
+    {
+      "symbol": "FAM83D",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 82
+    },
+    {
+      "symbol": "PLCG2",
+      "gene_id": "ENSG00000197943",
+      "n_cooccurrence": 63,
+      "n_gene_total": 419
+    },
+    {
+      "symbol": "C9orf72",
+      "gene_id": null,
+      "n_cooccurrence": 243,
+      "n_gene_total": 3115
+    },
+    {
+      "symbol": "AP2B1",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 52
+    },
+    {
+      "symbol": "WASF2",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 40
+    },
+    {
+      "symbol": "BTK",
+      "gene_id": null,
+      "n_cooccurrence": 11,
+      "n_gene_total": 5587
+    },
+    {
+      "symbol": "IKBKG",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 310
+    },
+    {
+      "symbol": "TSPAN33",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 29
+    },
+    {
+      "symbol": "KCNA2",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 183
+    },
+    {
+      "symbol": "RYR3",
+      "gene_id": null,
+      "n_cooccurrence": 17,
+      "n_gene_total": 439
+    },
+    {
+      "symbol": "PTPN11",
+      "gene_id": null,
+      "n_cooccurrence": 9,
+      "n_gene_total": 1933
+    },
+    {
+      "symbol": "FDFT1",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 279
+    },
+    {
+      "symbol": "PPT1",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 417
+    },
+    {
+      "symbol": "EFNB2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 281
+    },
+    {
+      "symbol": "KNG1",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 310
+    },
+    {
+      "symbol": "RPS7",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 277
+    },
+    {
+      "symbol": "CTNNB1",
+      "gene_id": null,
+      "n_cooccurrence": 26,
+      "n_gene_total": 4699
+    },
+    {
+      "symbol": "ARHGEF7",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 75
+    },
+    {
+      "symbol": "SYNGAP1",
+      "gene_id": null,
+      "n_cooccurrence": 4,
+      "n_gene_total": 364
+    },
+    {
+      "symbol": "PRKCB",
+      "gene_id": null,
+      "n_cooccurrence": 10,
+      "n_gene_total": 292
+    },
+    {
+      "symbol": "SLC18A2",
+      "gene_id": "ENSG00000165646",
+      "n_cooccurrence": 1,
+      "n_gene_total": 173
+    },
+    {
+      "symbol": "GET1",
+      "gene_id": null,
+      "n_cooccurrence": 1,
+      "n_gene_total": 85
+    },
+    {
+      "symbol": "LRP2",
+      "gene_id": null,
+      "n_cooccurrence": 16,
+      "n_gene_total": 482
+    },
+    {
+      "symbol": "ITGAM",
+      "gene_id": null,
+      "n_cooccurrence": 20,
+      "n_gene_total": 670
+    },
+    {
+      "symbol": "GNAI1",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 133
+    },
+    {
+      "symbol": "LRPAP1",
+      "gene_id": null,
+      "n_cooccurrence": 5,
+      "n_gene_total": 87
+    },
+    {
+      "symbol": "INPP5F",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 58
+    },
+    {
+      "symbol": "DLG4",
+      "gene_id": null,
+      "n_cooccurrence": 28,
+      "n_gene_total": 236
+    },
+    {
+      "symbol": "B2M",
+      "gene_id": null,
+      "n_cooccurrence": 18,
+      "n_gene_total": 2138
+    },
+    {
+      "symbol": "NOTCH1",
+      "gene_id": null,
+      "n_cooccurrence": 145,
+      "n_gene_total": 10098
+    },
+    {
+      "symbol": "CCNH",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 93
+    },
+    {
+      "symbol": "BIN2",
+      "gene_id": null,
+      "n_cooccurrence": 3,
+      "n_gene_total": 275
+    },
+    {
+      "symbol": "LARS2",
+      "gene_id": null,
+      "n_cooccurrence": 2,
+      "n_gene_total": 105
+    },
+    {
+      "symbol": "NR1H2",
+      "gene_id": "ENSG00000131408",
+      "n_cooccurrence": 9,
+      "n_gene_total": 145
+    },
+    {
+      "symbol": "MS4A4E",
+      "gene_id": null,
+      "n_cooccurrence": 28,
+      "n_gene_total": 34
+    },
+    {
+      "symbol": "SFTPB",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 276
+    },
+    {
+      "symbol": "CAMK2A",
+      "gene_id": null,
+      "n_cooccurrence": 24,
+      "n_gene_total": 356
+    },
+    {
+      "symbol": "SNCA",
+      "gene_id": null,
+      "n_cooccurrence": 168,
+      "n_gene_total": 2132
+    },
+    {
+      "symbol": "ADCY7",
+      "gene_id": null,
+      "n_cooccurrence": 0,
+      "n_gene_total": 74
+    },
+    {
+      "symbol": "CEL",
+      "gene_id": null,
+      "n_cooccurrence": 14,
+      "n_gene_total": 4183
+    }
+  ]
+}
